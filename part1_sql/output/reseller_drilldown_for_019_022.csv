@@ -1,0 +1,4 @@
+reseller_id,month,order_count,total_quantity,total_revenue,avg_revenue_per_order,avg_unit_revenue
+RS019,April,3,3,2635.8,878.6,878.6
+RS019,May,5,10,10852.98,2170.6,1085.3
+RS022,May,6,11,6875.7,1145.95,625.06

@@ -75,6 +75,152 @@ The dashboard covers April to June and supports interactive exploration of the a
 - North recorded the highest regional revenue, followed closely by West and South, while East recorded the lowest revenue among the four regions.
 - Significant revenue changes are flagged for investigation rather than treated as explanations of business performance.
 
+# Root Cause Analysis (RCA) — Ethnic Wear Revenue Growth
+
+## Business Problem
+
+Ethnic Wear revenue increased significantly from April to May. The objective of this RCA was to investigate the drivers behind this growth by analyzing regional contribution, order metrics, reseller performance and product-level revenue distribution.
+
+## 1. Regional Revenue Contribution
+
+### FACT
+Ethnic Wear revenue increased by 77.10% between April and May, representing a revenue increase of ₹80,586.84.
+
+The West region contributed the largest share of the total revenue increase.
+
+| Region | Revenue Increase | Growth % | Contribution to Total Increase |
+|---|---:|---:|---:|
+| West | ₹25,727.83 | 105.27% | 31.93% |
+| South | ₹22,558.42 | 75.38% | 27.99% |
+| East | ₹18,405.55 | 78.13% | 22.84% |
+| North | ₹13,895.04 | 52.24% | 17.24% |
+
+### INTERPRETATION
+West was the largest contributor to Ethnic Wear revenue growth in absolute terms, contributing 31.93% of the total increase.
+
+### POTENTIAL ACTION
+Investigate reseller activity and product demand patterns in West to understand the factors associated with the revenue increase and identify opportunities for further analysis.
+
+---
+
+## 2. West Region Performance Analysis
+
+### FACT
+
+| Metric | April | May | Change |
+|---|---:|---:|---:|
+| Orders | 14 | 25 | +78.57% |
+| Revenue | ₹24,438.88 | ₹50,166.71 | +105.27% |
+| Average Revenue per Order | ₹1,745.63 | ₹2,006.67 | +14.96% |
+
+### INTERPRETATION
+Revenue growth in West coincided with a substantial increase in order count and an increase in average revenue per order. The increase in order count was proportionally larger than the increase in average revenue per order.
+
+### POTENTIAL ACTION
+Monitor order volume and average revenue per order separately to understand whether future growth is driven primarily by transaction volume or order value.
+
+---
+
+## 3. Reseller-Level Contribution Analysis
+
+### FACT
+
+The reseller-level analysis identified RS019 and RS022 as the two largest contributors to the West region's revenue increase.
+
+| Reseller | Revenue Increase | Contribution to West Increase |
+|---|---:|---:|
+| RS019 | ₹8,217.18 | 31.93% |
+| RS022 | ₹6,875.70 | 26.72% |
+| RS023 | ₹5,889.01 | 22.88% |
+| RS021 | ₹2,623.92 | 10.19% |
+| RS020 | ₹2,122.02 | 8.24% |
+
+RS019 and RS022 together contributed approximately 58.65% of the West region's revenue increase.
+
+### INTERPRETATION
+Revenue growth within West was concentrated among a small number of resellers. RS019 and RS022 represented the largest combined contribution to the regional increase.
+
+### POTENTIAL ACTION
+Prioritize further investigation of RS019 and RS022 to understand their order patterns and product-level performance. Validate findings against additional months before applying them to broader reseller strategies.
+
+---
+
+## 4. RS019 Performance Drill-Down
+
+### FACT
+
+| Metric | April | May |
+|---|---:|---:|
+| Orders | 3 | 5 |
+| Total Quantity | 3 | 10 |
+| Revenue | ₹2,635.80 | ₹10,852.98 |
+| Average Revenue per Order | ₹878.60 | ₹2,170.60 |
+| Average Revenue per Unit | ₹878.60 | ₹1,085.30 |
+
+RS019's revenue increased by 311.99% from April to May.
+
+### INTERPRETATION
+RS019's revenue growth coincided with increases in order count, quantity and average revenue per order.
+
+Average revenue per unit also increased, although this metric may be influenced by product mix and cannot be interpreted as a pure price increase.
+
+### POTENTIAL ACTION
+Investigate product mix, order patterns and demand across subsequent months to determine whether this growth pattern is sustained.
+
+---
+
+## 5. Product-Level Revenue Distribution — RS019
+
+### FACT
+
+RS019 generated ₹10,852.98 in May Ethnic Wear revenue across five product records.
+
+| Product | May Revenue | Contribution |
+|---|---:|---:|
+| Ethnic Wear Item 154 | ₹3,931.95 | 36.23% |
+| Ethnic Wear Item 261 | ₹2,722.86 | 25.09% |
+| Ethnic Wear Item 477 | ₹2,236.10 | 20.60% |
+| Ethnic Wear Item 976 | ₹1,495.99 | 13.78% |
+| Ethnic Wear Item 549 | ₹466.08 | 4.29% |
+
+The top three products accounted for approximately 81.92% of RS019's May revenue.
+
+### INTERPRETATION
+RS019's May revenue was concentrated among three of the five product records, with Item 154 contributing the largest share at 36.23%.
+
+### POTENTIAL ACTION
+Review the availability and demand patterns of the top contributing products and monitor their performance in subsequent months before making inventory or assortment decisions.
+
+---
+
+## 6. Analytical Approach
+
+The RCA was performed using SQL-based analysis across multiple levels:
+
+- Regional revenue comparisons using conditional aggregation.
+- Revenue growth and contribution calculations.
+- Order count and average revenue per order analysis.
+- Reseller-level revenue comparison.
+- Reseller drill-down using quantity, order count and revenue metrics.
+- Product-level revenue contribution analysis.
+
+Revenue was calculated as:
+
+`Revenue = Quantity × Unit Price`
+
+Regional analysis required joining the orders table with the resellers table using `reseller_id`.
+
+## 7. Key Takeaways
+
+- Ethnic Wear revenue increased by 77.10% from April to May.
+- West contributed 31.93% of the total revenue increase.
+- West revenue growth coincided with increased order volume and average revenue per order.
+- RS019 and RS022 contributed approximately 58.65% of West's revenue increase.
+- RS019's revenue growth was associated with increases in order count, quantity and average revenue per order.
+- Three product records accounted for approximately 81.92% of RS019's May revenue.
+
+This analysis demonstrates a structured approach to business problem-solving through data exploration, regional comparison, reseller-level investigation and product-level analysis. Findings represent observed patterns in the available dataset and do not establish causation.
+
 ## Technology Stack
 
 - **SQL / SQLite:** Revenue aggregation, category analysis, regional comparisons, and reseller analysis.
