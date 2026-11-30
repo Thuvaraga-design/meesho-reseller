@@ -1,0 +1,17 @@
+region,revenue_increase,growth_pct,contribution_pct
+West,25727.83,105.27,31.93
+South,22558.42,75.38,27.99
+East,18405.55,78.13,22.84
+North,13895.04,52.24,17.24
+
+reseller_id,revenue_increase,contribution_pct,increase_rank
+RS019,8217.18,31.94,1
+RS022,6875.7,26.72,2
+RS023,5889.01,22.89,3
+RS021,2623.92,10.2,4
+RS020,2122.02,8.25,5
+
+month,revenue,mom_change_pct
+April,419417.43,NULL
+May,444594.25,6.0
+June,398055.24,-10.47

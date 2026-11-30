@@ -31,21 +31,21 @@ The West region contributed 31.93% of the total Ethnic Wear revenue increase bet
 
 ![Reseller Contribution](reseller_contribution.png)
 
-RS019 and RS022 collectively contributed 58.65% of West's Ethnic Wear revenue increase between April and May. This concentration indicates that a small number of resellers accounted for a substantial share of the observed regional growth, warranting further investigation into their sales activity and product mix.
+RS019 and RS022 collectively contributed 58.66% of West's Ethnic Wear revenue increase between April and May. This concentration indicates that a small number of resellers accounted for a substantial share of the observed regional growth, warranting further investigation into their sales activity and product mix.
 
 ### 3. Root Cause Analysis
 
 #### 3.1 West Region — Ethnic Wear
 
-The West region experienced a 105.27% increase in Ethnic Wear revenue between April and May. This increase was accompanied by a 78.57% rise in order volume and a 14.96% increase in average revenue per order.
+The West region experienced a 105.27% increase in Ethnic Wear revenue between April and May. This increase was accompanied by a 78.57% rise in order volume and a 14.95% increase in average revenue per order.
 
 These patterns suggest that the revenue increase reflected both greater order activity and a higher average revenue per order during the period.
 
 #### 3.2 Reseller-Level Contribution
 
-Two resellers, RS019 and RS022, contributed 58.65% of the West region's Ethnic Wear revenue increase.
+Two resellers, RS019 and RS022, contributed 58.66% of the West region's Ethnic Wear revenue increase.
 
-RS019 recorded a 311.99% revenue increase. Product-level analysis further showed that its top three products accounted for 81.92% of its May revenue.
+RS019 recorded a 311.75% revenue increase. Product-level analysis further showed that its top three products accounted for 81.92% of its May revenue.
 
 ### 4. Business Implications & Investigation Priorities
 

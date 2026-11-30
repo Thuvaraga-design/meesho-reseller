@@ -111,7 +111,7 @@ Investigate reseller activity and product demand patterns in West to understand 
 |---|---:|---:|---:|
 | Orders | 14 | 25 | +78.57% |
 | Revenue | ₹24,438.88 | ₹50,166.71 | +105.27% |
-| Average Revenue per Order | ₹1,745.63 | ₹2,006.67 | +14.96% |
+| Average Revenue per Order | ₹1,745.63 | ₹2,006.67 | +14.95% |
 
 ### INTERPRETATION
 Revenue growth in West coincided with a substantial increase in order count and an increase in average revenue per order. The increase in order count was proportionally larger than the increase in average revenue per order.
@@ -129,13 +129,13 @@ The reseller-level analysis identified RS019 and RS022 as the two largest contri
 
 | Reseller | Revenue Increase | Contribution to West Increase |
 |---|---:|---:|
-| RS019 | ₹8,217.18 | 31.93% |
+| RS019 | ₹8,217.18 | 31.94% |
 | RS022 | ₹6,875.70 | 26.72% |
 | RS023 | ₹5,889.01 | 22.88% |
 | RS021 | ₹2,623.92 | 10.19% |
 | RS020 | ₹2,122.02 | 8.24% |
 
-RS019 and RS022 together contributed approximately 58.65% of the West region's revenue increase.
+RS019 and RS022 together contributed approximately 58.66% of the West region's revenue increase.
 
 ### INTERPRETATION
 Revenue growth within West was concentrated among a small number of resellers. RS019 and RS022 represented the largest combined contribution to the regional increase.
@@ -157,7 +157,7 @@ Prioritize further investigation of RS019 and RS022 to understand their order pa
 | Average Revenue per Order | ₹878.60 | ₹2,170.60 |
 | Average Revenue per Unit | ₹878.60 | ₹1,085.30 |
 
-RS019's revenue increased by 311.99% from April to May.
+RS019's revenue increased by 311.75% from April to May.
 
 ### INTERPRETATION
 RS019's revenue growth coincided with increases in order count, quantity and average revenue per order.
@@ -203,6 +203,7 @@ The RCA was performed using SQL-based analysis across multiple levels:
 - Reseller-level revenue comparison.
 - Reseller drill-down using quantity, order count and revenue metrics.
 - Product-level revenue contribution analysis.
+- Contribution percentages and rankings calculated in SQL using CTEs and window functions (`SUM() OVER()`, `RANK()`, `LAG()`); see `part1_sql/rca_cte_window.sql`.
 
 Revenue was calculated as:
 
@@ -215,7 +216,7 @@ Regional analysis required joining the orders table with the resellers table usi
 - Ethnic Wear revenue increased by 77.10% from April to May.
 - West contributed 31.93% of the total revenue increase.
 - West revenue growth coincided with increased order volume and average revenue per order.
-- RS019 and RS022 contributed approximately 58.65% of West's revenue increase.
+- RS019 and RS022 contributed approximately 58.66% of West's revenue increase.
 - RS019's revenue growth was associated with increases in order count, quantity and average revenue per order.
 - Three product records accounted for approximately 81.92% of RS019's May revenue.
 
@@ -228,6 +229,7 @@ This analysis demonstrates a structured approach to business problem-solving thr
 - **Power BI:** Dashboard development and interactive visualisation.
 - **CSV:** Data exchange between analysis and pipeline components.
 - **pytest:** Automated testing.
+- CTEs and window functions
 
 ## Project Safeguards
 

@@ -1,0 +1,6 @@
+reseller_id,revenue_increase,contribution_pct,increase_rank
+RS019,8217.18,31.94,1
+RS022,6875.7,26.72,2
+RS023,5889.01,22.89,3
+RS021,2623.92,10.2,4
+RS020,2122.02,8.25,5
