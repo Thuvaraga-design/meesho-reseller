@@ -63,3 +63,4 @@ Based on the observed patterns, the following areas may warrant further investig
 - The analysis identifies observed patterns and associations rather than establishing causation.
 - The business implications are suggested investigation priorities and have not been validated through implementation.
 - The analysis covers only the April–June period.
+- Revenue figures include returned, cancelled and pending orders (gross order value).

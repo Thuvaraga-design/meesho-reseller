@@ -42,7 +42,7 @@ SELECT
     COUNT(o.order_id) AS count_order_id
 FROM resellers r
 LEFT JOIN orders o ON r.reseller_id = o.reseller_id
-WHERE r.reseller_id = 'RS024' -- the specific reseller with zero orders
+WHERE r.reseller_id = 'RS024'; -- the specific reseller with zero orders
 
 /*
 -- COUNT(*) AS count_all - counts all Rows in the resellers table

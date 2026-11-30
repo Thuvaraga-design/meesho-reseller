@@ -1,0 +1,22 @@
+total_rows,distinct_order_ids
+900,900
+
+
+
+null_order_id,null_reseller_id,null_category,null_month,null_quantity,null_unit_price,null_status
+0,0,0,0,0,0,0
+
+invalid_rows
+0
+
+orphan_orders
+0
+
+reseller_id,reseller_name,region
+RS024,Ahmedabad Reseller 6,West
+
+status,orders,revenue,revenue_pct
+Delivered,638,918042.82,72.74
+Returned,115,159422.88,12.63
+Cancelled,91,116258.64,9.21
+Pending,56,68342.58,5.42

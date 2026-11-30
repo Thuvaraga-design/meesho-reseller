@@ -1,0 +1,5 @@
+region,revenue_increase,growth_pct,contribution_pct
+West,21537.78,115.07,37.68
+East,19656.63,161.87,34.39
+South,14163.95,59.53,24.78
+North,1804.91,7.15,3.16
