@@ -60,7 +60,7 @@ Built in Power BI on the SQL outputs from Part 1. Source file: [`Meesho_Reseller
 Dataset is simulated: 900 orders, 24 resellers, April–June.
 
 - **Ethnic Wear grew +77.10% (Apr–May).** West contributed 31.93% of the increase, and two resellers accounted for 58.66% of West's increase. The finding held on delivered-only orders (West 37.68%, same two resellers 66.53%). See `part1_sql/rca_queries.sql`.
-- **22% of gross revenue came from returned or cancelled orders**, found through SQL data-quality checks (duplicates, nulls, invalid values, orphan records), which also flagged 1 reseller with no orders.
+- **21.8% of gross revenue came from returned or cancelled orders**, found through SQL data-quality checks (duplicates, nulls, invalid values, orphan records), which also flagged 1 reseller with no orders.
 - **Revenue monitoring engine** (Part 2) validates feeds and flags month-on-month changes against an 8% threshold, with automated Pytest scenarios.
 
 ### Dashboard Features
