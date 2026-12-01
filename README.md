@@ -51,7 +51,17 @@ Power BI provides an interactive dashboard for exploring revenue, category, regi
 
 The Power BI dashboard provides an interactive overview of revenue, orders, reseller count, category performance, monthly trends, and regional revenue.
 
-![Meesho Reseller Sales Performance Dashboard](dashboard/dashboard_screenshot.png)
+![Power BI Dashboard](dashboard/dashboard_screenshot.png)
+
+**KPI dashboard for regional sales managers to spot declining categories and drill down from region to reseller to product.**
+Built in Power BI on the SQL outputs from Part 1. Source file: [`Meesho_Reseller_Sales_Dashboard.pbix`](dashboard/Meesho_Reseller_Sales_Dashboard.pbix)
+
+## Key findings
+Dataset is simulated: 900 orders, 24 resellers, April–June.
+
+- **Ethnic Wear grew +77.10% (Apr–May).** West contributed 31.93% of the increase, and two resellers accounted for 58.66% of West's increase. The finding held on delivered-only orders (West 37.68%, same two resellers 66.53%). See `part1_sql/rca_queries.sql`.
+- **22% of gross revenue came from returned or cancelled orders**, found through SQL data-quality checks (duplicates, nulls, invalid values, orphan records), which also flagged 1 reseller with no orders.
+- **Revenue monitoring engine** (Part 2) validates feeds and flags month-on-month changes against an 8% threshold, with automated Pytest scenarios.
 
 ### Dashboard Features
 
